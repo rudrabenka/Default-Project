@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple DevOps Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="page">
+        <header class="header">
+            <p class="badge">DevOps Learning Project</p>
+            <h1>My Simple CI/CD Dashboard</h1>
+            <p class="subtitle">A tiny Python FastAPI app deployed automatically with GitHub Actions.</p>
+        </header>
+
+        <main class="card">
+            <h2>Current Message</h2>
+            <p class="hint">This message comes from the backend. Change it in <code>app/main.py</code>, push to <code>master</code>, and your pipeline should deploy it.</p>
+
+            <!-- The message below is filled in by the backend when the page loads. -->
+            <div class="message-box" id="message-box">{{ message }}</div>
+
+            <div class="actions">
+                <button id="refresh-btn" type="button">Refresh Message from API</button>
+                <span id="status" class="status">Ready</span>
+            </div>
+
+            <div class="info-grid">
+                <div class="info-item">
+                    <span class="label">API Endpoint</span>
+                    <code>/api/message</code>
+                </div>
+                <div class="info-item">
+                    <span class="label">Health Check</span>
+                    <code>/health</code>
+                </div>
+                <div class="info-item">
+                    <span class="label">Deploy Branch</span>
+                    <code>master</code>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>Made for learning DevOps, one small change at a time.</p>
+        </footer>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,170 @@
+/* Simple, clean styling. No fancy frameworks needed. */
+
+:root {
+    --bg: #f4f7fb;
+    --card: #ffffff;
+    --text: #1f2937;
+    --muted: #5f6b7a;
+    --accent: #0f766e;
+    --accent-dark: #0b5f59;
+    --border: #dbe4ee;
+    --soft: #eef6f5;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(180deg, #eef6ff 0%, var(--bg) 100%);
+    color: var(--text);
+}
+
+.page {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px 32px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.badge {
+    display: inline-block;
+    margin: 0 0 12px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: var(--soft);
+    color: var(--accent);
+    font-weight: bold;
+    font-size: 0.85rem;
+}
+
+h1 {
+    margin: 0;
+    font-size: 2.2rem;
+    line-height: 1.2;
+}
+
+.subtitle {
+    margin: 12px auto 0;
+    max-width: 620px;
+    color: var(--muted);
+    font-size: 1.05rem;
+}
+
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px;
+    box-shadow: 0 8px 24px rgba(31, 41, 55, 0.06);
+}
+
+.card h2 {
+    margin: 0 0 8px;
+    font-size: 1.4rem;
+}
+
+.hint {
+    margin: 0 0 20px;
+    color: var(--muted);
+    line-height: 1.6;
+}
+
+.message-box {
+    padding: 20px;
+    border-radius: 12px;
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    font-size: 1.15rem;
+    line-height: 1.6;
+    min-height: 72px;
+}
+
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: 18px;
+    flex-wrap: wrap;
+}
+
+button {
+    border: 0;
+    border-radius: 10px;
+    padding: 12px 18px;
+    background: var(--accent);
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: var(--accent-dark);
+}
+
+button:disabled {
+    opacity: 0.7;
+    cursor: wait;
+}
+
+.status {
+    color: var(--muted);
+    font-size: 0.95rem;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 14px;
+    margin-top: 24px;
+}
+
+.info-item {
+    padding: 14px;
+    border-radius: 10px;
+    background: #fbfdff;
+    border: 1px solid var(--border);
+}
+
+.label {
+    display: block;
+    margin-bottom: 6px;
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+code {
+    font-family: Consolas, "Courier New", monospace;
+    background: #eef2f7;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 0.95em;
+}
+
+.footer {
+    text-align: center;
+    color: var(--muted);
+    margin-top: 22px;
+    font-size: 0.95rem;
+}
+
+@media (max-width: 600px) {
+    .page {
+        padding: 28px 16px 24px;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    .card {
+        padding: 20px;
+    }
+}
